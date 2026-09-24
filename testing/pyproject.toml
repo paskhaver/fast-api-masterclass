@@ -1,0 +1,28 @@
+[project]
+name = "testing"
+version = "0.1.0"
+description = "Testing section"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "fastapi[standard]>=0.161.0",
+    "greenlet>=3.5.6",
+    "pydantic>=2.14.1",
+    "sqlmodel>=0.0.48",
+]
+
+[dependency-groups]
+dev = [
+    "httpx2>=2.16.0",
+    "pytest>=9.1.1",
+    "pytest-asyncio>=1.4.0",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.17.2",
+]
+
+[tool.ruff.lint]
+select = ["I"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
